@@ -1,0 +1,14 @@
+[
+    {
+    "id": 1,
+    "firstName": "Romain",
+    "lastName": "DINEL",
+    "favoriteRecipeId": 3
+    },
+    {
+    "id": 2,
+    "firstName": "Yrvinne",
+    "lastName": "CAFARDY",
+    "favoriteRecipeId": 2
+    }
+]

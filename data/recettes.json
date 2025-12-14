@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1,
+    "name": "Gratin de légumes au curry",
+    "difficulty": "moyenne",
+    "ingredients": [
+      "courgettes",
+      "carottes",
+      "crème fraîche",
+      "curry",
+      "fromage râpé"
+    ],
+    "isVegetarian": true
+  },
+  {
+    "id": 2,
+    "name": "Gratin de banane jaune",
+    "difficulty": "moyen",
+    "ingredients": [
+      "boeuf"
+    ],
+    "isVegetarian": true
+  },
+  {
+    "id": 3,
+    "name": "Poulet rôti",
+    "difficulty": "moyen",
+    "ingredients": [
+      "poulet entier",
+      "beurre",
+      "ail",
+      "thym",
+      "romarin",
+      "pommes de terre",
+      "sel",
+      "poivre"
+    ],
+    "isVegetarian": false
+  }
+]
